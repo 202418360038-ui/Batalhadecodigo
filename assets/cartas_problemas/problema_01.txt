@@ -1,0 +1,33 @@
+OO SS
+{) 0 : ¥
+| ~ > 0 QO o
+) PROBLEMA 01
+. >" 0 “0 ; .
+| ;' | Ni Tha b' ;
+; .
+| ; , } " 1 1 1 1
+| ; . : ll na
+DV 0 | t
+fl ( )
+programa { :
+_ funcao inicio() {
+, inteiro y = 3 Om
+1 = 2
+lo inteiro x =5
+inteiro soma = x + y
+| escreval("a soma é: “ |
+» soma
+escreva(" | qualéo” , .
+“valor de x?") "
+. \y
+} 0
+‘ @)
+7 4 i
+| | \; % ih
+0 : 1 "Ox | A",
+0 '? | - | f ' 0
+| 0 0: ” O" be
+| {) n ee all 6
+] 0
+7a 0 |
+0 0 ( {) () }

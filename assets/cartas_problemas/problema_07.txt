@@ -1,0 +1,28 @@
+> SS ll LL
+0 ; : )
+|) PROBLEMA 07
+>) > 0 0
+; SN NS 1,
+7 i 0) 8) QO 1 0
+\ : s) : 1 1 1 1
+| ;
+| 1
+o
+’ |
+programa {
+funcao inicio() {
+9 | Cadeia aluno = “lucas”
+| real ni = 8.5
+real n2 = 6.5 |
+real media = (ni+ni)/2 |
+escreva("o aluno “, aluno, |
+“ ficou com media: “, media) |
+1
+} @)
+a -
+) | “Osea ~
+ry ; } m0,
+0 QO. a
+U n ee ? fe
+| , Le @
+ee OO ST ETC C“‘#ETTTC ):COCSGG

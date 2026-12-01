@@ -1,0 +1,27 @@
+1 ETE - a i @ @ 4}
+{) 0 ,
+4 2 0 0 0
+“PROBLEMA 12
+\ . As 3 wi
+' 1 . \ Vy 4 1, '
+, f . 0 0 1 Q
+. | mr a 1
+1 Ay (
+1 }
+0 0
+| 0
+funcao inicio() {
+0 = iJ = oe
+1¢ cadeia Vendedor = “mauir
+| inteiro MetaVendas = 200
+_ inteiro VendasFeitas = ;
+MetaVendas
+escreva(Vendedor, “ vendeu “, |
+VendasFeitas)
+tL | a |
+) “east. C U, j U G 0
+; : ™ 1 | j oe 0
+( | | 0 ~
+YO ) a O74
+a | 0 1
+q ee, eee ll

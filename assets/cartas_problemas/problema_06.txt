@@ -1,0 +1,26 @@
+CS lll ee _
+0 fi |
+| » 0 Oo
+| BLEMA OG
+»\ = _ 0 0
+f i ) i ty 4
+| 1,
+| a ) 0 0 1 Q
+_ , ee he
+| {) " D ; |
+si U
+programa i
+funcao inicio() { |
+0 inteiro a = 4 i
+| inteiro b = 9 |
+inteiro c =a *¥b
+inteirod=c/a |
+escreva("d vale: ", d, "")
+escreva("d é igual a b? ")
+= } 0 — a
+“ ; ' Bs 0
+15 | i, »
+| “One ~*~
+. j | 0
+| : 0 1 '
+> ee Eee Ct) CF

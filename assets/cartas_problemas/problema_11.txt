@@ -1,0 +1,28 @@
+0 ee ee
+4) 0 ee’ i
+| » 0 0 «
+ROBLEMA 11
+| >» 0° 0 |
+i . ‘tO 0 % 7] 1, ' t
+! *) 70 ) 0 1 0 Q
+| : ’ } Rs es eel
+| ; ; | on (
+| . Bae 1
+Dy a
+) | | .
+| 0
+0 | 0
+funcao inicio() {
+9, cadeia DiasSemana =
+igo “segunda a sexta"
+'inteiro Diastrabalho = 5
+_ real ValorPassagem = 8.56 |
+real GastoTotal =
+Diastrabalho* ValorPassagem
+escreva("Dias", DiasSemana, |
+escreva("gasto de transporte “5 ~
+U
+» GastoTotal) 4
+~ ry n » | 1 ~ Q ‘
+06 ) ‘ a ee
+je . aU ? , (

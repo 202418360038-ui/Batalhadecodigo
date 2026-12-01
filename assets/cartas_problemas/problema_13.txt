@@ -1,0 +1,32 @@
+— (W713
+{) 0 wna
+~ 2 0 Q «
+) PROBLEMA 13
+7 . () 0 ; “0
+: ‘ ; 0 fy 1 ,
+ef ; U 0 0 L 0
+BY 1 ’ SR es ee (ee
+} } ; ro o-
+Di 0
+| 1 | i ( 0
+runcao inicio() {
+cadeia Passageiro = “Ariane”
+real PesoMala = 28.50 (
+0 .
+19 real Pesomax = 23.90
+, se (PesoMala <= Pesomax){
+| escreva(Passageiro, “:") |
+escreva(" mala liberada”,
+“ sem taxas”) 0%
+senao H
+escreva(Passageiro, ":") jp -
+escreva(" mala liberada”,
+“ com taxas”) .
+i
+) QO | nu ' o
+= ) U
+| YO () : QO 7
+CC —_——— SL —— —_—— 1. 0
+_ 0 l
+0 {) ( f) f ,
+ee, ee el

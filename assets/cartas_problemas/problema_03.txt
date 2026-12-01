@@ -1,0 +1,29 @@
+OL lh
+a) 0 ma .
+~~ > 0 Qo |
+) ‘PROBLEMA 03
+t) ™)) “0
+| : Re Fl 1 1 i
+! a ; {) (9) 0 L 0
+| ‘+ f ) SS | 1 1
+; ; ; ae on
+o \ |
+|| programa {
+funcao inicio() {
+inteiro n=1
+, n= w* 2 C
+iy n=n* 2
+n=n*2
+escreva("o valor final “,
+“de neé:", n) |
+escreva(" quantas vezes (n)", .
+“ 01 multiplicado?”) |
+\
+} 0
+| } ra Malle
+0 | | }.
+| ) q | 0 "
+Uo () | 7
+7 6) 1
+0 0 { {) ' () }
+a OOOO TLTTTTTC“‘EUTC‘C( (‘a ‘ST §#): J

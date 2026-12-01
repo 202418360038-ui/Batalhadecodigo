@@ -1,0 +1,32 @@
+LS Wl
+{) 0
+0 QO 0 o
+ROBLEMA 15
+t >» 0 ; 0
+| : %% 1 |
+| . 0 0 1 Q
+\ 1 on {
+D1
+D
+j | ’ *
+| O
+0 |
+| 0
+——E——— | f
+0; programa {
+1 hel * .
+¢  funcao inicio() {
+L a * =
+inteiro lacinhos = 4
+| cadeia pessoa = “Hana”
+se (pessoa == “Hana”){
+escreva("“Hana tem “,
+| lacinhos, “ lacinhos")
+= O | 1 ‘ 4
+() 0) } 0 ] ons 1
+= os u f
+| 3 1 “Ona ;
+| } ) | } ’ 0 1 -
+hr) v
+“0 D Oui ! Nae
+. | Q i

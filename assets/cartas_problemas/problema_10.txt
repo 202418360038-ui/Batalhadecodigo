@@ -1,0 +1,27 @@
+aaa i Ll ee
+{) 0 ; ; ;
+» 0 Q 0
+ROBLEMA 10
+| i Sa 11.
+| 4 \) 1 ;
+, _ 0 i
+Bao 0
+J : 0
+funcao inicio() {
+
+_ Cadeia Jogador = “vitor
+inteiro MoedasColet = 7
+inteiro PontosPMoeda = 5 ,
+inteiro PontuacaoFinal =
+
+MoedasColet * PontosPMoeda ,
+escreva("Jogador: ",
+Jogador, “\n") |
+escreva("pontos finais: “, |
+PontuacaoFinal )
+
+, 0 A re . 1 6G
+
+al .U | 1
+
+OO Ee eLLC“‘TUUC( lgj)T.CUG

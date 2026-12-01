@@ -1,0 +1,27 @@
+rrr | eee ll—te
+a) 0 —_
+» ’ 0 0 Q 0
+J ae mY 3
+) ‘PROBLEMA 05
+= :
+'y Se 0 % A 1, :
+b. | | 0 0 0 1 QO
+: ; : : 1 1 1 1
+: 1 of i
+| \ | d
+| | }
+funcao inicio() { :
+( |
+| cadeia Pnome = “pedro’ |
+cadeia Snome = “santos”
+cadeia email = Pnome + |
+“." + Snome + “@gmail.com”
+escreva("o email criado é: “)
+escreva( email) |
+)} a On 0 0M oF 0 0
+t (} J 0 ] 0 \ Ww j
+, ™ 1 | S 0
+1 nian Boni 1 "
+. : | oan
+1 0% ye ot
+OO TE TN —“C*=i‘“‘C_CNCNCSC“(‘SN ):*COGJ

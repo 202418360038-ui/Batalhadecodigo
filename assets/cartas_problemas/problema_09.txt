@@ -1,0 +1,30 @@
+}
+~~ Ga F 2 0 0
+| : !
+‘PROBLEMA 09
+» by ~ >» 0 0
+.. ; S ; ~\ 2 1, q
+I : { > ) : 1 1 1 1
+| Q ‘ | ,
+’ ,
+()
+programa {
+funcao inicio() { |
+0 cadeia nome = “Beatriz” |
+im inteiro AnoAtual = 2026 |
+inteiro AnoNascimento = 2006 :
+inteiro IdadeProximoAno = q
+(AnoAtual - AnoNascimento) + 1 i
+escreva(nome, “ tera ", |
+IdadeProximoAno, “ ano que vem")
+} ( : j v 4 j
+| . } 4p , UY YU, | 1 : 4
+) J : 0 ] ) ] t ,™
+¢ 0
+1 : D 0 ‘
+| '
+1. | "~ Tet "
+} : 1 0 1 . re. . Y»
+a0) () ; 0 T a
+a | Q l
+> eee Dg

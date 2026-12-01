@@ -1,0 +1,26 @@
+0) 5 —
+| 2» 0 0 0 |
+ROBLEMA 08
+| > ra ,
+\*} ‘Sh % » 1
+4 ; {) 1 .
+] : ; i) @) 6) L 0
+: -
+] t 1 } 1 1 1 1
+programa {
+funcao inicio() { |
+cadeia Produto = “camiseta” (
+i. real PrecoOriginal = 80.6
+0
+real Desconto = 15.0
+| real PrecoFinal =
+PrecoOriginal - Desconto |
+| escreva("Produto: ", ;
+Produto, “\n") |
+escreva(|"valor a pagar: R$", §”
+PrecoFinall)
+Q 7 1 "Oma
+0) U ; WU
+—— CT ae
+; O 0 () oY ()
+ee i eee

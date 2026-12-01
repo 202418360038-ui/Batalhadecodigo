@@ -1,0 +1,31 @@
+ww
+a) 0 b )
+> 0 Oo
+i >» 0 0
+\\ On . SS
+| i . 0 0 0 1 Q
+; : 1 ou (
+! oO 4
+|
+programa {
+_. funcao inicio() {
+inteiro a = 10 c
+07 inteiro b=a
+1
+0 a=7
+. inteiro diferenca = b-a |
+. escreva("o valor de b é: " .
+» b)
+escreva("o valor da diferenca é:
+, diferenca)
+} |
+} " )
+Tay 09 ] ) Sy ¥ i
+: ; . | | i ie 0
+’ |
+} | <<,
+} | | "Onmat ’ ‘
+: | f . Oo >
+| 0 a" | 5
+-) + ee : 1 oO
+OEE Tr .C(‘(;SSC‘(‘((E):«COG

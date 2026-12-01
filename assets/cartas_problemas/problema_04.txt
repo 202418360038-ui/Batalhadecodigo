@@ -1,0 +1,18 @@
+i —___————  —  w—e————— ets
+|) PROBLEMA 04
+| . 1,
+| | U
+| programa {
+funcao inicio() {
+inteiro x =1
+: inteiro y = 2
+| inteiroz=x+ty
+X=Z-xX
+y=zZ-y
+escreva("x = “, X, |
+a = s- y )
+escreva((" qual o valor’, |
+“de (z) no final?")] L.
+¢
+| 4 . | "0 4 um | er
+| i ae eee

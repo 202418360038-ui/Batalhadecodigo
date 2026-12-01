@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080c12">
+<title>Batalha de Códigos | Trabalho de Conclusão de Curso</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="readingProgress" aria-hidden="true"><span></span></div>
+<canvas id="codeRain" aria-hidden="true"></canvas>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<div class="site-shell">
+<header class="topbar glass">
+  <a class="brand" href="#home"><span class="brand-icon">{P}</span><span><b>BATALHA DE CÓDIGOS</b><small>LIVRO DIGITAL</small></span></a>
+  <nav class="desktop-nav"><a href="#proposito">Nossa história</a><a href="#mecanica">Dinâmica</a><a href="#elementos">Componentes</a><a href="#regras">Regras</a><a href="#desenvolvedores">Desenvolvedores</a></nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Abrir navegação">☰</button>
+  <a class="nav-cta" href="#jogar">CONHECER O JOGO <span>↗</span></a>
+</header>
+<nav class="mobile-nav glass" id="mobileNav"><a href="#proposito">Nossa história</a><a href="#mecanica">Dinâmica</a><a href="#elementos">Componentes</a><a href="#regras">Regras</a><a href="#desenvolvedores">Desenvolvedores</a></nav>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> TRABALHO DE CONCLUSÃO DE CURSO</div>
+    <div class="hero-kicker">UMA IDEIA QUE NASCEU NA SALA DE AULA</div>
+    <h1>APRENDER<br><span>JOGANDO.</span></h1>
+    <p>O Batalha de Códigos é um Trabalho de Conclusão de Curso criado a partir da experiência de estudantes de Informática que perceberam como a lógica de programação e os algoritmos podem ser difíceis no início do curso. Este projeto transforma essa necessidade em um jogo físico de elementos, criado para ensinar, desafiar e aproximar novos estudantes do pensamento computacional.</p>
+    <div class="hero-actions"><a class="btn-primary" href="#proposito">CONHEÇA NOSSA HISTÓRIA <span>→</span></a><a class="btn-quiet" href="#regras">LER O LIVRO DE REGRAS <span>↘</span></a></div>
+    <div class="hero-stats"><div><strong>45</strong><span>PROBLEMAS EM PORTUGOL</span></div><div><strong>08</strong><span>COMANDOS ESPECIAIS</span></div><div><strong>100</strong><span>MOEDAS DO JOGO</span></div></div>
+  </div>
+  <div class="hero-stage computing-stage">
+    <div class="stage-ring ring-one"></div><div class="stage-ring ring-two"></div>
+    <div class="binary-orbit binary-orbit-one">01001000 01001111 01001100 01000001 01001100 01000111 01001111</div>
+    <div class="binary-orbit binary-orbit-two">10101010 01010101 11001010 00110101 01001100 10100101</div>
+    <div class="chip-illustration">
+      <div class="chip-pins pins-top"></div><div class="chip-pins pins-bottom"></div>
+      <div class="chip-pins pins-left"></div><div class="chip-pins pins-right"></div>
+      <div class="chip-core"><span class="chip-symbol">{P}</span><b>PROCESSAMENTO</b><small>LÓGICA · ALGORITMOS</small></div>
+    </div>
+    <div class="floating-code code-panel-one"><span>programa {</span><br>&nbsp; funcao inicio() {<br>&nbsp;&nbsp; inteiro pensar = 1<br>&nbsp;&nbsp; escreva("aprender")<br>&nbsp; }<br>}</div>
+    <div class="floating-code code-panel-two"><span>01000010 01000001</span><br>01010100 01000001<br>01001100 01001000 01000001</div>
+    <div class="tech-orbit-label orbit-label-one">PENSAMENTO LÓGICO</div>
+    <div class="tech-orbit-label orbit-label-two">LINGUAGEM PORTUGOL</div>
+  </div>
+  <div class="hero-bottom"><span>DESLIZE PARA EXPLORAR</span><span class="scroll-line"></span><span>PROJETO EDUCACIONAL</span></div>
+</section>
+<section class="section purpose-section" id="proposito">
+  <div class="section-head">
+    <div><span class="section-index">A HISTÓRIA DO PROJETO</span><h2>COMO NASCEU<br><em>O BATALHA DE CÓDIGOS</em></h2></div>
+    <p>O Batalha de Códigos nasceu de uma dificuldade real observada no início da formação em Informática: compreender a lógica por trás dos algoritmos pode ser um obstáculo para permanecer e avançar no curso.</p>
+  </div>
+  <div class="purpose-lead">
+    <span class="purpose-symbol" aria-hidden="true">⌘</span>
+    <div><span class="purpose-kicker">A NECESSIDADE</span><h3>Transformar uma aprendizagem difícil em uma experiência participativa.</h3>
+    <p>Nos primeiros contatos com programação, muitos estudantes ainda estão construindo noções de sequência, condição, variável e pensamento computacional. Quando o ensino fica restrito a exercícios repetitivos e explicações abstratas, parte dos iniciantes encontra dificuldade para acompanhar o conteúdo, perde a motivação e pode se afastar da área.</p></div>
+  </div>
+  <div class="purpose-columns">
+    <article><span class="purpose-number">01</span><h3>O problema que motivou a criação</h3><p>A ideia surgiu das dificuldades vividas pelos próprios desenvolvedores no primeiro ano do curso de Informática e também observadas em estudantes que ingressaram depois. A dificuldade de compreender lógica de programação e algoritmos não é apenas uma questão de resolver exercícios: ela pode comprometer a confiança, o interesse e a continuidade da trajetória acadêmica.</p><p>Essa realidade foi observada inclusive em uma instituição de ensino com tradição na formação técnica, o que reforçou a percepção de que são necessárias ferramentas de apoio que tornem o primeiro contato com a programação mais acessível.</p></article>
+    <article><span class="purpose-number">02</span><h3>Por que utilizar a gamificação?</h3><p>O jogo propõe uma experiência recreativa, mas orientada à aprendizagem. Ao transformar a interpretação de códigos em desafios entre participantes, a atividade estimula atenção, raciocínio, comunicação, participação e tomada de decisão.</p><p>A proposta não é substituir as aulas nem simplificar o conteúdo a ponto de retirar sua importância. É oferecer outra maneira de praticar conceitos, experimentar o pensamento algorítmico e aprender em interação com outras pessoas.</p></article>
+    <article><span class="purpose-number">03</span><h3>O objetivo pedagógico</h3><p>O objetivo é apoiar o ensino de lógica de programação e algoritmos para estudantes iniciantes dos anos iniciais de Informática e áreas afins, utilizando códigos em Portugol e uma dinâmica lúdica, interativa e progressiva.</p><p>O jogador precisa acompanhar instruções, compreender condições, observar operações e prever a saída de um programa. Assim, o conteúdo deixa de ser apenas uma explicação abstrata e passa a ser praticado por meio de situações de jogo.</p></article>
+  </div>
+  <div class="purpose-bottom">
+    <div><span class="purpose-kicker">A PROPOSTA DO BATALHA DE CÓDIGOS</span><h3>Raciocinar, desafiar, aprender e permanecer.</h3></div>
+    <p>O jogo foi pensado como uma ferramenta de apoio pedagógico para tornar a aprendizagem mais leve, engajadora e social, sem perder o foco nos fundamentos de algoritmos e programação.</p>
+  </div>
+</section>
+
+<section class="authors-section" id="desenvolvedores">
+  <div class="authors-heading"><span class="section-index">QUEM CRIOU O PROJETO</span><h2>IDEIA, PESQUISA E<br><em>DESENVOLVIMENTO.</em></h2><p>Este jogo foi desenvolvido como Trabalho de Conclusão de Curso (TCC), reunindo pesquisa, criatividade e a vontade de tornar o ensino de programação mais acessível.</p></div>
+  <div class="authors-grid">
+    <article class="author-person"><div class="photo-placeholder ari-photo-frame"><img src="assets/foto_ari.jpg" alt="Foto de Ariane"></div><h3>Ariane Lohana Santana Pereira</h3><span>DESENVOLVEDORA</span></article>
+    <article class="author-person"><div class="photo-placeholder mauir-photo-frame"><img src="assets/foto_mauir.webp" alt="Foto de Mauir"></div><h3>Mauir de Jesus dos Santos</h3><span>DESENVOLVEDOR</span></article>
+    <article class="author-person advisor-person"><div class="photo-placeholder advisor-photo-frame"><img src="assets/foto_orientador.png" alt="Foto do orientador Marcio Almeida"></div><h3>Marcio Almeida</h3><span>ORIENTADOR</span></article>
+  </div>
+</section>
+
+
+<section class="section intro-section" id="mecanica">
+  <div class="section-head"><div><span class="section-index">MECÂNICA DO JOGO</span><h2>QUANDO O CÓDIGO<br><em>VIRA DESAFIO</em></h2></div><p>Inspirado na dinâmica de jogos de elementos como Uno, Batalha de Códigos transforma conhecimento em disputa, recompensa e estratégia.</p></div>
+  <div class="glass mechanic-panel">
+    <div class="mechanic-main"><span class="micro-label">A DINÂMICA CENTRAL</span><h3>Na sua vez, você não responde.<br><em>Você desafia.</em></h3><p>O jogador da vez compra uma carta do baralho de problemas e desafia o jogador ao lado — inicialmente seguindo o sentido horário — a descobrir qual será a saída do código apresentado em Portugol.</p><div class="code-window"><div class="window-top"><span></span><span></span><span></span><small>desafio.portugol</small></div><pre><b>programa</b> {
+  <b>funcao</b> inicio() {
+    inteiro pontos = 2
+    escreva(pontos + 1)
+  }
+}</pre><div class="code-output"><span>SAÍDA ESPERADA</span><b>?</b></div></div></div>
+    <div class="outcome-stack">
+      <article class="outcome win"><div class="outcome-symbol">✓</div><span>SE A RESPOSTA ESTIVER CERTA</span><h4>O desafiado ganha.</h4><p>Recebe o número de moedas indicado na carta de problema.</p><small>RECOMPENSA → JOGADOR DESAFIADO</small></article>
+      <article class="outcome lose"><div class="outcome-symbol">×</div><span>SE A RESPOSTA ESTIVER ERRADA</span><h4>O desafiante ganha.</h4><p>Recebe os pontos correspondentes ao nível de dificuldade da carta.</p><small>RECOMPENSA → JOGADOR DESAFIANTE</small></article>
+    </div>
+  </div>
+</section>
+
+<section class="section cards-section" id="elementos">
+  <div class="section-head"><div><span class="section-index">COMANDOS E DESAFIOS</span><h2>ESTRATÉGIA EM<br><em>CADA JOGADA</em></h2></div><p>Os desafios trabalham a interpretação de códigos. Os elementos visuais de computação ajudam a apresentar os conceitos presentes no jogo.</p></div>
+  <div class="category-tabs" role="tablist">
+    <button class="category-tab active" type="button" data-tab="problems">PROBLEMAS DE PORTUGOL</button>
+    <button class="category-tab" type="button" data-tab="specials">COMANDOS ESPECIAIS</button>
+  </div>
+  <div class="tab-panel active" id="problems">
+    <div class="problem-gallery-heading">
+      <div><span class="micro-label">BARALHO DE PROBLEMAS</span><h3>Cartas de <em>Portugol</em></h3></div>
+      <p>As cartas estão organizadas por nível de dificuldade. Cada categoria reúne suas 15 cartas em sequência, lado a lado. Selecione uma carta para ampliá-la.</p>
+    </div>
+    <div class="problem-design-description glass">
+      <span class="micro-label">IDENTIDADE VISUAL DAS CARTAS</span>
+      <h4>Uma linguagem visual inspirada no universo da programação</h4>
+      <p>As cartas têm formato vertical e fundo escuro, com uma moldura luminosa, números binários distribuídos pelo cenário e feixes de luz que destacam o conteúdo. Na parte superior, aparece a identificação “PROBLEMA” e sua numeração; logo abaixo, um símbolo em forma de losango apresenta o nível de dificuldade. O centro é ocupado por uma janela que lembra um editor de código, com comandos em Portugol destacados por cores, facilitando a leitura e aproximando o visual da experiência de programar.</p>
+      <p>A cor dos elementos binários acompanha o nível: verde para o fácil, amarelo para o médio e vermelho para o difícil. Assim, a categoria pode ser reconhecida rapidamente sem alterar a identidade visual comum do baralho.</p>
+    </div>
+
+    <section class="problem-level-section easy" aria-labelledby="problem-easy-title">
+      <div class="problem-level-heading"><div><span class="micro-label">PROBLEMAS 01 A 15</span><h4 id="problem-easy-title">Nível <em>fácil</em></h4></div><p>Primeiro contato com a lógica: leitura de variáveis, operações simples e compreensão da saída de pequenos trechos de código.</p><span class="problem-count">15 CARTAS</span></div>
+      <div class="hard-card-grid problem-card-grid all-problems-grid" id="easyProblemCards">
+        <button class="hard-problem-card" type="button" data-problem-card="1" aria-label="Ampliar carta de problema 01"><img src="assets/cartas_problemas/problema_01.webp" alt="Carta de problema 01"><span>PROBLEMA 01</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="2" aria-label="Ampliar carta de problema 02"><img src="assets/cartas_problemas/problema_02.webp" alt="Carta de problema 02"><span>PROBLEMA 02</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="3" aria-label="Ampliar carta de problema 03"><img src="assets/cartas_problemas/problema_03.webp" alt="Carta de problema 03"><span>PROBLEMA 03</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="4" aria-label="Ampliar carta de problema 04"><img src="assets/cartas_problemas/problema_04.webp" alt="Carta de problema 04"><span>PROBLEMA 04</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="5" aria-label="Ampliar carta de problema 05"><img src="assets/cartas_problemas/problema_05.webp" alt="Carta de problema 05"><span>PROBLEMA 05</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="6" aria-label="Ampliar carta de problema 06"><img src="assets/cartas_problemas/problema_06.webp" alt="Carta de problema 06"><span>PROBLEMA 06</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="7" aria-label="Ampliar carta de problema 07"><img src="assets/cartas_problemas/problema_07.webp" alt="Carta de problema 07"><span>PROBLEMA 07</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="8" aria-label="Ampliar carta de problema 08"><img src="assets/cartas_problemas/problema_08.webp" alt="Carta de problema 08"><span>PROBLEMA 08</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="9" aria-label="Ampliar carta de problema 09"><img src="assets/cartas_problemas/problema_09.webp" alt="Carta de problema 09"><span>PROBLEMA 09</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="10" aria-label="Ampliar carta de problema 10"><img src="assets/cartas_problemas/problema_10.webp" alt="Carta de problema 10"><span>PROBLEMA 10</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="11" aria-label="Ampliar carta de problema 11"><img src="assets/cartas_problemas/problema_11.webp" alt="Carta de problema 11"><span>PROBLEMA 11</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="12" aria-label="Ampliar carta de problema 12"><img src="assets/cartas_problemas/problema_12.webp" alt="Carta de problema 12"><span>PROBLEMA 12</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="13" aria-label="Ampliar carta de problema 13"><img src="assets/cartas_problemas/problema_13.webp" alt="Carta de problema 13"><span>PROBLEMA 13</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="14" aria-label="Ampliar carta de problema 14"><img src="assets/cartas_problemas/problema_14.webp" alt="Carta de problema 14"><span>PROBLEMA 14</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="15" aria-label="Ampliar carta de problema 15"><img src="assets/cartas_problemas/problema_15.webp" alt="Carta de problema 15"><span>PROBLEMA 15</span><small>AMPLIAR CARTA ↗</small></button>
+      </div>
+    </section>
+
+    <section class="problem-level-section medium" aria-labelledby="problem-medium-title">
+      <div class="problem-level-heading"><div><span class="micro-label">PROBLEMAS 16 A 30</span><h4 id="problem-medium-title">Nível <em>médio</em></h4></div><p>Desafios que exigem acompanhar condições, comparar valores e interpretar diferentes caminhos de execução.</p><span class="problem-count">15 CARTAS</span></div>
+      <div class="hard-card-grid problem-card-grid all-problems-grid" id="mediumProblemCards">
+        <button class="hard-problem-card" type="button" data-problem-card="16" aria-label="Ampliar carta de problema 16"><img src="assets/cartas_problemas/problema_16.webp" alt="Carta de problema 16"><span>PROBLEMA 16</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="17" aria-label="Ampliar carta de problema 17"><img src="assets/cartas_problemas/problema_17.webp" alt="Carta de problema 17"><span>PROBLEMA 17</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="18" aria-label="Ampliar carta de problema 18"><img src="assets/cartas_problemas/problema_18.webp" alt="Carta de problema 18"><span>PROBLEMA 18</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="19" aria-label="Ampliar carta de problema 19"><img src="assets/cartas_problemas/problema_19.webp" alt="Carta de problema 19"><span>PROBLEMA 19</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="20" aria-label="Ampliar carta de problema 20"><img src="assets/cartas_problemas/problema_20.webp" alt="Carta de problema 20"><span>PROBLEMA 20</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="21" aria-label="Ampliar carta de problema 21"><img src="assets/cartas_problemas/problema_21.webp" alt="Carta de problema 21"><span>PROBLEMA 21</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="22" aria-label="Ampliar carta de problema 22"><img src="assets/cartas_problemas/problema_22.webp" alt="Carta de problema 22"><span>PROBLEMA 22</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="23" aria-label="Ampliar carta de problema 23"><img src="assets/cartas_problemas/problema_23.webp" alt="Carta de problema 23"><span>PROBLEMA 23</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="24" aria-label="Ampliar carta de problema 24"><img src="assets/cartas_problemas/problema_24.webp" alt="Carta de problema 24"><span>PROBLEMA 24</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="25" aria-label="Ampliar carta de problema 25"><img src="assets/cartas_problemas/problema_25.webp" alt="Carta de problema 25"><span>PROBLEMA 25</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="26" aria-label="Ampliar carta de problema 26"><img src="assets/cartas_problemas/problema_26.webp" alt="Carta de problema 26"><span>PROBLEMA 26</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="27" aria-label="Ampliar carta de problema 27"><img src="assets/cartas_problemas/problema_27.webp" alt="Carta de problema 27"><span>PROBLEMA 27</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="28" aria-label="Ampliar carta de problema 28"><img src="assets/cartas_problemas/problema_28.webp" alt="Carta de problema 28"><span>PROBLEMA 28</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="29" aria-label="Ampliar carta de problema 29"><img src="assets/cartas_problemas/problema_29.webp" alt="Carta de problema 29"><span>PROBLEMA 29</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="30" aria-label="Ampliar carta de problema 30"><img src="assets/cartas_problemas/problema_30.webp" alt="Carta de problema 30"><span>PROBLEMA 30</span><small>AMPLIAR CARTA ↗</small></button>
+      </div>
+    </section>
+
+    <section class="problem-level-section hard" aria-labelledby="problem-hard-title">
+      <div class="problem-level-heading"><div><span class="micro-label">PROBLEMAS 31 A 45</span><h4 id="problem-hard-title">Nível <em>difícil</em></h4></div><p>Desafios de maior complexidade, com estruturas e combinações de comandos que exigem análise cuidadosa da execução.</p><span class="problem-count">15 CARTAS</span></div>
+      <div class="hard-card-grid problem-card-grid all-problems-grid" id="hardProblemCards">
+        <button class="hard-problem-card" type="button" data-problem-card="31" aria-label="Ampliar carta de problema 31"><img src="assets/cartas_problemas/problema_31.webp" alt="Carta de problema 31"><span>PROBLEMA 31</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="32" aria-label="Ampliar carta de problema 32"><img src="assets/cartas_problemas/problema_32.webp" alt="Carta de problema 32"><span>PROBLEMA 32</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="33" aria-label="Ampliar carta de problema 33"><img src="assets/cartas_problemas/problema_33.webp" alt="Carta de problema 33"><span>PROBLEMA 33</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="34" aria-label="Ampliar carta de problema 34"><img src="assets/cartas_problemas/problema_34.webp" alt="Carta de problema 34"><span>PROBLEMA 34</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="35" aria-label="Ampliar carta de problema 35"><img src="assets/cartas_problemas/problema_35.webp" alt="Carta de problema 35"><span>PROBLEMA 35</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="36" aria-label="Ampliar carta de problema 36"><img src="assets/cartas_problemas/problema_36.webp" alt="Carta de problema 36"><span>PROBLEMA 36</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="37" aria-label="Ampliar carta de problema 37"><img src="assets/cartas_problemas/problema_37.webp" alt="Carta de problema 37"><span>PROBLEMA 37</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="38" aria-label="Ampliar carta de problema 38"><img src="assets/cartas_problemas/problema_38.webp" alt="Carta de problema 38"><span>PROBLEMA 38</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="39" aria-label="Ampliar carta de problema 39"><img src="assets/cartas_problemas/problema_39.webp" alt="Carta de problema 39"><span>PROBLEMA 39</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="40" aria-label="Ampliar carta de problema 40"><img src="assets/cartas_problemas/problema_40.webp" alt="Carta de problema 40"><span>PROBLEMA 40</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="41" aria-label="Ampliar carta de problema 41"><img src="assets/cartas_problemas/problema_41.webp" alt="Carta de problema 41"><span>PROBLEMA 41</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="42" aria-label="Ampliar carta de problema 42"><img src="assets/cartas_problemas/problema_42.webp" alt="Carta de problema 42"><span>PROBLEMA 42</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="43" aria-label="Ampliar carta de problema 43"><img src="assets/cartas_problemas/problema_43.webp" alt="Carta de problema 43"><span>PROBLEMA 43</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="44" aria-label="Ampliar carta de problema 44"><img src="assets/cartas_problemas/problema_44.webp" alt="Carta de problema 44"><span>PROBLEMA 44</span><small>AMPLIAR CARTA ↗</small></button>
+        <button class="hard-problem-card" type="button" data-problem-card="45" aria-label="Ampliar carta de problema 45"><img src="assets/cartas_problemas/problema_45.webp" alt="Carta de problema 45"><span>PROBLEMA 45</span><small>AMPLIAR CARTA ↗</small></button>
+      </div>
+    </section>
+
+    <div class="problem-card-preview glass" id="problemCardPreview" aria-live="polite">
+      <div class="problem-preview-image"><img id="problemPreviewImage" src="assets/cartas_problemas/problema_01.webp" alt="Carta de problema selecionada"></div>
+      <div class="problem-preview-copy">
+        <span class="micro-label" id="problemPreviewTag">SELECIONE UMA CARTA PARA VER A RESOLUÇÃO</span>
+        <h4 id="problemPreviewTitle">Resolução comentada</h4>
+        <section class="solution-block"><b>RESPOSTA CORRETA</b><p id="problemPreviewAnswer">Ao selecionar uma das 45 cartas, a resposta correspondente aparecerá aqui.</p></section>
+        <section class="solution-block"><b>RACIOCÍNIO LÓGICO</b><p id="problemPreviewReason">A explicação acompanha a execução do código, mostrando como as variáveis, condições, repetições e funções levam ao resultado.</p></section>
+      </div>
+    </div>
+  </div>
+  <div class="tab-panel" id="specials">
+    <div class="specials-intro"><div><span class="micro-label">COMANDOS ESPECIAIS</span><h3>O inesperado faz parte da estratégia.</h3></div><p>Os comandos especiais são elementos de efeito que podem alterar pontuação, proteger jogadores ou modificar o fluxo da partida. Selecione um comando para conhecer seu efeito.</p></div>
+    <div class="special-grid">
+      <button class="special-card glass" data-special="vinculo"><span class="special-art"><img src="assets/cards/vinculo.jpg" alt="Carta Vínculo"></span><span class="special-copy"><b>Vínculo</b><small>EFEITO DE INTERAÇÃO</small><i>Ver efeito ↗</i></span></button>
+      <button class="special-card glass" data-special="sobrecarga"><span class="special-art"><img src="assets/cards/sobrecarga.jpg" alt="Carta Sobrecarga"></span><span class="special-copy"><b>Sobrecarga</b><small>BÔNUS DE PONTUAÇÃO</small><i>Ver efeito ↗</i></span></button>
+      <button class="special-card glass" data-special="reflexo"><span class="special-art"><img src="assets/cards/reflexo.jpg" alt="Carta Reflexo"></span><span class="special-copy"><b>Reflexo</b><small>DEFESA</small><i>Ver efeito ↗</i></span></button>
+      <button class="special-card glass" data-special="inversao"><span class="special-art"><img src="assets/cards/inversao.jpg" alt="Carta Inversão"></span><span class="special-copy"><b>Inversão</b><small>MUDANÇA DE FLUXO</small><i>Ver efeito ↗</i></span></button>
+      <button class="special-card glass" data-special="ilusao_realidade"><span class="special-art"><img src="assets/cards/ilusao_realidade.jpg" alt="Carta Ilusão de realidade"></span><span class="special-copy"><b>Ilusão de realidade</b><small>ALTERAÇÃO DE PONTUAÇÃO</small><i>Ver efeito ↗</i></span></button>
+      <button class="special-card glass" data-special="descarga"><span class="special-art"><img src="assets/cards/descarga.jpg" alt="Carta Descarga"></span><span class="special-copy"><b>Descarga</b><small>ATAQUE</small><i>Ver efeito ↗</i></span></button>
+      <button class="special-card glass" data-special="congelado"><span class="special-art"><img src="assets/cards/congelado.jpg" alt="Carta Congelado"></span><span class="special-copy"><b>Congelado</b><small>CONTROLE DE TURNO</small><i>Ver efeito ↗</i></span></button>
+      <button class="special-card glass" data-special="batalha_direta"><span class="special-art"><img src="assets/cards/batalha_direta.jpg" alt="Carta Batalha direta"></span><span class="special-copy"><b>Batalha direta</b><small>DESAFIO ESPECIAL</small><i>Ver efeito ↗</i></span></button>
+    </div>
+    <div class="special-detail glass" id="specialDetail" aria-live="polite"><div class="special-detail-art"><img id="specialDetailImage" src="assets/cards/vinculo.jpg" alt="Carta selecionada"></div><div><span class="micro-label" id="specialDetailType">EFEITO DE INTERAÇÃO</span><h3 id="specialDetailTitle">Vínculo</h3><p id="specialDetailText">Vincula os ganhos ou perdas de pontos de dois jogadores.</p><div class="effect-note"><b>COMO INTERPRETAR</b><span id="specialDetailHint">Consulte o efeito impresso na carta e aplique-o aos jogadores envolvidos.</span></div><div class="effect-note special-rules-note"><b>REGRAS DE UTILIZAÇÃO</b><span id="specialDetailRules">Confira quando o comando pode ser utilizado e quais restrições se aplicam.</span></div></div></div>
+  </div>
+</section>
+
+<section class="section coin-section" id="codecoin">
+  <div class="section-head"><div><span class="section-index">MOEDAS E PONTUAÇÃO</span><h2>AS MOEDAS E<br><em>AS ESCOLHAS DO JOGO</em></h2></div><p>A Moeda de Código representa a pontuação e também um recurso estratégico. Saber quando acumular ou gastar pode fazer diferença.</p></div>
+  <div class="coin-layout">
+    <div class="coin-float-scene" aria-hidden="true"><div class="coin-halo"></div><div class="coin-3d coin-art"><img src="assets/codecoin_oficial.png" alt=""></div><span class="coin-trail">01000011 01001111 01000100 01001001 01000111 01001111</span></div>
+    <div class="coin-functions">
+      <button class="coin-function glass" type="button" data-coin-info="victory"><div class="function-icon">01</div><div><span>OBJETIVO DA PARTIDA</span><h3>Acumular para vencer</h3><p>Entenda como as moedas definem o resultado da partida.</p></div></button>
+      <button class="coin-function glass" type="button" data-coin-info="purchase"><div class="function-icon">02</div><div><span>ESTRATÉGIA DURANTE O JOGO</span><h3>Comprar comandos especiais</h3><p>Veja como usar moedas para adquirir efeitos.</p></div></button>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="section rules-section" id="regras">
+  <div class="section-head"><div><span class="section-index">LIVRO DE REGRAS</span><h2>ABRA O LIVRO.<br><em>DESCUBRA AS REGRAS.</em></h2></div><p>Um livro de regras interativo: abra a capa, explore as páginas ilustradas e vire as folhas para avançar pelo regulamento.</p></div>
+  <div class="book-scene">
+    <div class="book-hint"><span class="hint-pulse"></span> CLIQUE NA CAPA PARA ABRIR O MANUAL</div>
+    <div class="rulebook" id="rulebook" aria-label="Livro interativo de regras">
+      <button class="book-cover" id="bookCover" aria-label="Abrir livro de regras">
+        <span class="cover-edge"></span>
+        <span class="cover-binary binary-a">01010000 01010010 01001111 01000111 01010010 01000001 01001101 01000001</span>
+        <span class="cover-binary binary-b">10100101 01001001 01000111 01001111 01000011 01001111 01000100 01000101</span>
+        <span class="cover-circuit circuit-a"></span><span class="cover-circuit circuit-b"></span>
+        <span class="cover-shine"></span>
+        <img class="cover-official-logo" src="assets/logo_batalha_codigos.png" alt="Logo Batalha de Códigos">
+        <span class="cover-open">ABRA O LIVRO PARA DESCOBRIR AS REGRAS <b>↗</b></span>
+      </button>
+      <div class="book-inside" id="bookInside" aria-hidden="true">
+        <button class="cover-return-zone" id="coverReturn" aria-label="Fechar o livro pela borda da capa"></button>
+        <div class="book-spine"></div>
+        <article class="book-page left-page">
+          <div class="page-binary-code" aria-hidden="true"><span>01000010 01000001 01010100 01000001 01001100 01001000 01000001</span><span>10100101 01001011 01001111 01000100 01000101 00110001 00110000</span></div>
+          <div class="page-top"><span>BATALHA DE CÓDIGOS · LIVRO DE REGRAS</span><span id="leftPageNumber">01 de 24</span></div>
+          <div class="page-content" id="leftPageContent"></div>
+          <div class="page-bottom"><span>LIVRO DO JOGADOR</span><span>◆</span></div>
+        </article>
+        <article class="book-page right-page" id="rightPage">
+          <div class="page-binary-code" aria-hidden="true"><span>01010000 01010010 01001111 01000111 01010010 01000001 01001101 01000001</span><span>00110001 00110000 00110001 00110000 01000011 01001111 01000100 01000101</span></div>
+          <div class="page-top"><span>BATALHA DE CÓDIGOS · LIVRO DE REGRAS</span><span id="rightPageNumber">02 de 24</span></div>
+          <div class="page-content" id="rightPageContent"></div>
+          <div class="page-bottom"><span>LIVRO DO JOGADOR</span><span>◆</span></div>
+          <button class="page-turn-zone" id="pageTurnZone" aria-label="Virar para a próxima página"></button>
+        </article>
+        <div class="book-controls">
+          <button class="book-control" id="bookClose" title="Fechar livro">× <span>FECHAR</span></button>
+          <div class="page-progress"><span id="pageProgress">PÁGINAS 01–02</span><div><i id="pageProgressBar"></i></div></div>
+          <div class="page-hint">CLIQUE NAS BORDAS DAS PÁGINAS PARA FOLHEAR</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card-play-animation card-table-scene" aria-label="Animação com cartas oficiais do jogo Batalha de Códigos">
+    <div class="felt-table"></div>
+    <div class="table-stack"><span></span><span></span><span></span><b>BARALHO DE DESAFIOS</b></div>
+    <img class="table-game-card table-game-card-a" src="assets/cards/problema_facil.jpg" alt="Carta de problema fácil">
+    <img class="table-game-card table-game-card-b" src="assets/cards/sobrecarga.jpg" alt="Carta especial Sobrecarga">
+    <img class="table-game-card table-game-card-c" src="assets/cards/batalha_direta.jpg" alt="Carta especial Batalha Direta">
+    <div class="table-coin"><img src="assets/codecoin_oficial.png" alt="Moeda de Código oficial do protótipo"></div>
+    <div class="table-coin coin-two"><img src="assets/codecoin_oficial.png" alt="Moeda de Código oficial do protótipo"></div>
+    <p>UMA PARTIDA ACONTECE A CADA JOGADA</p>
+  </div>
+  <div class="rules-note glass"><p><b>Sobre o protótipo:</b> o manual separa as regras já descritas pelo grupo das decisões que ainda precisam ser fechadas, como a meta de moedas, os preços das elementos especiais e o momento exato de compra e utilização.</p></div>
+</section>
+
+<section class="section quickstart" id="jogar">
+  <div class="quickstart-panel glass"><div><span class="section-index">VAMOS COMEÇAR?</span><h2>CONHECIMENTO<br>É <em>PODER.</em></h2><p>Leia o código, calcule a saída e transforme seu raciocínio em vantagem.</p><a class="btn-primary" href="#home">VOLTAR AO INÍCIO ↑</a></div><div class="quick-code"><span>ambiente://batalha-de-codigos</span><pre><b>programa</b> {
+  <b>funcao</b> inicio() {
+    cadeia status = "PRONTO"
+    escreva(status)
+  }
+}</pre><strong>SITUAÇÃO: <i>JOGADOR PRONTO</i></strong></div></div>
+</section>
+</main>
+<footer class="footer"><a class="brand" href="#home"><span class="brand-icon">{P}</span><span><b>BATALHA DE CÓDIGOS</b><small>LIVRO DIGITAL</small></span></a><p>Aprenda lógica. Desafie. Conquiste.</p><span>TRABALHO DE CONCLUSÃO DE CURSO · 2026</span></footer>
+</div>
+
+<div class="coin-info-overlay" id="coinInfoOverlay" aria-hidden="true">
+  <section class="coin-info-window" role="dialog" aria-modal="true" aria-labelledby="coinInfoTitle">
+    <button class="coin-info-close" id="coinInfoClose" aria-label="Fechar">×</button>
+    <span class="micro-label">MOEDA DE CÓDIGO</span><h2 id="coinInfoTitle">Acumular para vencer</h2>
+    <div id="coinInfoBody"></div>
+  </section>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/script.js"></script>
+</body></html>
